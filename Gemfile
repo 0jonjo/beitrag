@@ -46,7 +46,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   # Rspec for testing
-  gem "rspec-rails", "~> 8.1.0"
+  gem "rspec-rails", "~> 8.1.2"
 
   # Factory Bot for testing
   gem "factory_bot_rails"
